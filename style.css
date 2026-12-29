@@ -223,3 +223,5 @@ h2,.catch,.lim,.sum,.t2 b,.top,.iri,.day h4{font-weight:700}
 .hd h3,.fl h4,.grid8 p{font-weight:600}
 .no,h2 .n,.sum .n,.top .n,.iri .n{font-weight:600}
 .pr .now .yen,.pr .old{font-weight:700}
+/* キャッチと説明文はセンター（写真の横に並ぶ文字だけ左揃え）。行末の「、。」の分だけ右に寄せて見た目の中央に */
+.card>.catch{text-align:center;padding-left:22px;padding-right:8px}.card>.tx{text-align:center;padding-left:18px;padding-right:12px}
