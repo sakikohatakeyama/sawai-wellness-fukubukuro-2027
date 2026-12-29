@@ -278,3 +278,18 @@ section[id^="商品紹介"] h2{color:#a50c12}
 #商品紹介6.red{background-position:0 -55px!important}
 #商品紹介7.red{background-position:0 -56px!important}
 .hd h3 .qi{font-family:"Jost","Noto Sans JP","Hiragino Sans",sans-serif;font-weight:700;font-size:25px;letter-spacing:.05em;color:var(--red);margin-left:14px}
+#商品紹介1 .hd .qi{font-size:21px;letter-spacing:.02em;margin-left:10px}#商品紹介1 .hd h3 .one{font-size:30px}#商品紹介1 .hd+.hd{padding-top:20px}
+#商品紹介2.red{background-position:0 -18px!important}
+#商品紹介3.red{background-position:0 -47px!important}
+#商品紹介4.red{background-position:0 -67px!important}
+#商品紹介5.red{background-position:0 -15px!important}
+#商品紹介6.red{background-position:0 -23px!important}
+#商品紹介7.red{background-position:0 -24px!important}
+/* 01・02の文字を縦線の高さに収める */
+#商品紹介1 .hd h3{font-size:30px;line-height:35px}#商品紹介1 .hd .q{margin-top:3px}#商品紹介1 .hd .qi{line-height:1}#商品紹介1 .no{line-height:72px}#商品紹介1 .two{margin-top:24px}
+#商品紹介2.red{background-position:0 -78px!important}
+#商品紹介3.red{background-position:0 -23px!important}
+#商品紹介4.red{background-position:0 -43px!important}
+#商品紹介5.red{background-position:0 -75px!important}
+#商品紹介6.red{background-position:0 -83px!important}
+#商品紹介7.red{background-position:0 -0px!important}
