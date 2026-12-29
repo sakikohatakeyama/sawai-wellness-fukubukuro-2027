@@ -10,7 +10,7 @@ section{position:relative;overflow:hidden}
 .cream{background:var(--cream)}
 .deco{position:absolute;pointer-events:none}
 .n{font-family:"Jost";font-weight:700;letter-spacing:0;font-feature-settings:normal}
-.wave{display:block;width:500px;height:46px;background:url(images/wave.png) 0 0/500px auto}
+.wave{display:block;width:500px}
 h2{font-weight:900;font-size:38px;line-height:1.35;text-align:center;letter-spacing:.04em}
 .lead{text-align:center;font-size:18px;line-height:2;margin-top:14px}
 .tax{font-size:14px;font-weight:700;letter-spacing:0}
