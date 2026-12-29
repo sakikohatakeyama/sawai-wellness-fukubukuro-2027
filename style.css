@@ -253,3 +253,9 @@ section[id^="商品紹介"] h2{color:#a50c12}
 #商品紹介2.red{background-position:0 -60px!important}
 #商品紹介3.red{background-position:0 -26px!important}
 #商品紹介4.red{background-position:0 -83px!important}
+/* 薬膳・ハーブはパッケージだけを並べる */
+.packs{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 8px;padding:22px 16px 26px}.packs img{display:block;height:auto}
+.p7 img{width:100px}.p4{gap:14px;padding:22px 40px 28px}.p4 img{width:176px}
+#商品紹介2.red{background-position:0 -60px!important}
+#商品紹介3.red{background-position:0 -22px!important}
+#商品紹介4.red{background-position:0 -62px!important}
