@@ -259,3 +259,21 @@ section[id^="商品紹介"] h2{color:#a50c12}
 #商品紹介2.red{background-position:0 -60px!important}
 #商品紹介3.red{background-position:0 -22px!important}
 #商品紹介4.red{background-position:0 -62px!important}
+/* 08消臭マットは別ブロック（金）。商品写真は小さめに */
+#商品紹介5{padding:28px 22px 62px}#商品紹介4.red{padding-bottom:26px}
+.two figure{width:180px}.two figure img{height:166px}.two{gap:14px}
+.p4{padding:22px 70px 28px}.p4 img{width:134px}.p7{padding:22px 34px 26px}.p7 img{width:88px}
+.side{grid-template-columns:140px 1fr;column-gap:20px}.side img{width:132px}
+#商品紹介2.red{background-position:0 -51px!important}
+#商品紹介3.red{background-position:0 -71px!important}
+#商品紹介4.red{background-position:0 -19px!important}
+#商品紹介5.red{background-position:0 -0px!important}
+/* 金赤は商品ごとに交互：1=01・02金 2=03赤 3=04金 4=05赤 5=06金 6=07赤 7=08金 */
+#商品紹介2.red,#商品紹介3.red,#商品紹介4.red,#商品紹介5.red,#商品紹介6.red{padding:28px 22px 26px}#商品紹介7.red{padding:28px 22px 62px}
+#商品紹介2.red,#商品紹介4.red,#商品紹介6.red{background-image:repeating-conic-gradient(#e02a1e 0 25%,#ea3a2b 0 50%)}
+#商品紹介2.red{background-position:0 -50px!important}
+#商品紹介3.red{background-position:0 -79px!important}
+#商品紹介4.red{background-position:0 -15px!important}
+#商品紹介5.red{background-position:0 -47px!important}
+#商品紹介6.red{background-position:0 -55px!important}
+#商品紹介7.red{background-position:0 -56px!important}
