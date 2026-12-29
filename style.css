@@ -240,3 +240,8 @@ td{letter-spacing:.03em;font-size:15.5px;line-height:1.85}.cau{letter-spacing:.0
 /* 商品紹介01〜08の背景は金の市松 */
 section[id^="商品紹介"].red{background:repeating-conic-gradient(#d6a535 0 25%,#e0b44c 0 50%) 0 0/84px 84px}
 section[id^="商品紹介"] h2{color:#a50c12}
+/* 金の市松を4ブロック通しでつなげる（各ブロックの開始位置ぶんずらす） */
+#商品紹介1.red{background-position:0 -0px!important}
+#商品紹介2.red{background-position:0 -60px!important}
+#商品紹介3.red{background-position:0 -82px!important}
+#商品紹介4.red{background-position:0 -27px!important}
