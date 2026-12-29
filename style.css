@@ -225,3 +225,15 @@ h2,.catch,.lim,.sum,.t2 b,.top,.iri,.day h4{font-weight:700}
 .pr .now .yen,.pr .old{font-weight:700}
 /* キャッチと説明文はセンター（写真の横に並ぶ文字だけ左揃え）。行末の「、。」の分だけ右に寄せて見た目の中央に */
 .card>.catch{text-align:center;padding-left:22px;padding-right:8px}.card>.tx{text-align:center;padding-left:18px;padding-right:12px}
+/* 文字の詰まりをゆるめる（字間・行間） */
+.hd h3{font-size:35px;letter-spacing:.035em;line-height:1.3}.hd h3 .one{font-size:30px;letter-spacing:.02em}
+.hd .q{font-size:23px;letter-spacing:.05em;margin-top:6px}
+.no{letter-spacing:.01em;flex-basis:92px;width:92px;font-size:62px}
+.catch{letter-spacing:.045em;line-height:1.45;font-size:35px}.side .catch{font-size:25.5px;letter-spacing:.03em;line-height:1.5}
+.tx,.lead,.day p{letter-spacing:.06em}.tx{line-height:1.85}.side .tx{font-size:17.5px;letter-spacing:.045em;line-height:1.8}
+.lead{font-size:18px}
+.fl h4{letter-spacing:.05em}.fl span{letter-spacing:.04em;font-size:16px;margin-top:3px}.fl p{font-size:16.5px;letter-spacing:.03em;line-height:1.6;margin-top:5px}
+.grid8 p{letter-spacing:.03em;font-size:17.5px}.grid8 b{letter-spacing:.04em}
+.day h4{letter-spacing:.05em}figcaption{letter-spacing:.05em}
+td{letter-spacing:.03em;font-size:15.5px;line-height:1.85}.cau{letter-spacing:.03em;font-size:13.5px}
+.tax{letter-spacing:.03em}
