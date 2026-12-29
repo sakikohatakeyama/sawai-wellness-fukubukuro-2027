@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Jost:wght@500;600;700&family=Noto+Sans+JP:wght@500;700&family=Noto+Serif+JP:wght@600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Jost:wght@500;600;700&family=Noto+Sans+JP:wght@500;700;900&family=Zen+Kaku+Gothic+New:wght@700;900&display=swap');
 :root{--red:#c00000;--red2:#cc1717;--cream:#fff6e4;--ink:#3a0905;--gold:#d2a41e;--pale:#ffe9a8}
 *{box-sizing:border-box;margin:0;padding:0}
 html{-webkit-text-size-adjust:100%}
@@ -32,7 +32,7 @@ h2{font-weight:900;font-size:38px;line-height:1.35;text-align:center;letter-spac
 .pr .old s{text-decoration-color:var(--red);text-decoration-thickness:3px}
 .pr .old .n{font-size:32px}
 .pr .off{position:absolute;left:22px;top:59px;width:102px;height:102px;border-radius:50%;background:var(--red);color:#fff;text-align:center;padding-top:20px;line-height:1}
-.pr .off .n{font-size:44px;display:block;line-height:.86}.pr .off .n small{font-size:24px}.pr .off em{font-family:Jost;font-weight:700;font-style:normal;font-size:23px;letter-spacing:.04em}
+.pr .off .n{font-size:44px;display:block;line-height:.86}.pr .off .n small{font-size:24px}.pr .off em{font-family:"Jost";font-weight:700;font-style:normal;font-size:23px;letter-spacing:.04em}
 .pr .now{position:absolute;left:134px;top:42px;color:var(--red);white-space:nowrap;line-height:1}
 .pr .now .n{font-size:122px;letter-spacing:-.045em;line-height:1}
 .pr .now .yen{position:absolute;left:290px;bottom:15px;font-weight:900;font-size:46px;letter-spacing:0}
@@ -63,7 +63,7 @@ h2 .n{font-size:66px;line-height:1;color:var(--red);margin-right:2px}
 .card{position:relative;z-index:2;background:#fff;color:var(--ink);padding-bottom:34px}
 .card+.card{margin-top:26px}
 .hd{padding:26px 24px 0;display:grid;grid-template-columns:66px 1fr;column-gap:12px;align-items:center}
-.no{font-family:Jost;font-weight:600;font-size:54px;line-height:1;color:var(--red);border-right:2px solid var(--gold);letter-spacing:-.02em}
+.no{font-family:"Jost";font-weight:600;font-size:54px;line-height:1;color:var(--red);border-right:2px solid var(--gold);letter-spacing:-.02em}
 .hd h3{font-weight:900;font-size:27px;line-height:1.35;letter-spacing:.01em}
 .hd .q{font-weight:700;font-size:18px;line-height:1.4;color:var(--red);margin-top:2px}
 .catch{font-weight:900;font-size:25px;line-height:1.5;color:var(--red);padding:22px 24px 0}
@@ -115,8 +115,8 @@ th{width:104px;font-weight:700;color:var(--red)}
 .hd{grid-template-columns:78px 1fr}.hd+.hd{padding-top:18px}
 #締め{height:700px}
 .sheepline{height:176px;margin-top:34px}
-/* フォント：澤井珈琲ルール（見出し・キャッチ＝太めの明朝／本文・商品名＝ゴシック／英数字＝Jost） */
-.ttl b,h2,.catch,.lim,.sum{font-family:"Noto Serif JP","Hiragino Mincho ProN",serif;font-weight:700}
+
+.ttl b,h2,.catch,.lim,.sum{font-family:"Noto Sans JP","Hiragino Sans",sans-serif;font-weight:700}
 h2{font-size:37px;letter-spacing:.05em}
 .ttl .w{font-size:69px}.ttl .f{font-size:168px;margin-top:10px}
 .catch{font-size:27px;letter-spacing:.04em}
@@ -130,7 +130,7 @@ h2{font-size:37px;letter-spacing:.05em}
 /* 12/29 福袋感アップ：和柄市松＋紙袋から飛び出す商品。白い面は使わずベージュ／赤に */
 :root{--be:#fbe8c9;--be2:#fdf1dd;--cream:#f8dfb8}
 body{background:#fff}
-.red{background:conic-gradient(#cb1719 25%,#b81009 0 50%,#cb1719 0 75%,#b81009 0) 0 0/83.334px 83.334px;color:#fff}
+.red{background:conic-gradient(#ea3a2b 25%,#e02a1e 0 50%,#ea3a2b 0 75%,#e02a1e 0) 0 0/83.334px 83.334px;color:#fff}
 .price{background:var(--be)}
 .card,.grid8 div,.day div{background:var(--be2)}
 .grid8 .ph{background:none}
@@ -142,19 +142,19 @@ body{background:#fff}
 /* FV：支給の参考（市松・花びら・金の箱から飛び出す商品） */
 #FV{height:1072px}
 .kumo{position:absolute;width:190px;height:107px;background:#d6b44c;-webkit-mask:url(images/cloud.png) 0 0/100% 100%;mask:url(images/cloud.png) 0 0/100% 100%}
-.top{position:absolute;top:32px;left:0;width:100%;text-align:center;font-family:"Noto Serif JP",serif;font-weight:700;font-size:27px;line-height:1.3;letter-spacing:.16em;z-index:3}
+.top{position:absolute;top:32px;left:0;width:100%;text-align:center;font-family:"Noto Sans JP","Hiragino Sans",sans-serif;font-weight:700;font-size:27px;line-height:1.3;letter-spacing:.16em;z-index:3}
 .top .n{font-size:29px;letter-spacing:.1em;margin-left:14px}
 .t2{position:absolute;top:80px;left:0;width:100%;text-align:center;color:#fff;z-index:3}
-.t2 b{display:block;font-family:"Noto Serif JP","Hiragino Mincho ProN",serif;font-weight:700;line-height:1;white-space:nowrap}
+.t2 b{display:block;font-family:"Noto Sans JP","Hiragino Sans",sans-serif;font-weight:700;line-height:1;white-space:nowrap}
 .t2 .w{font-size:78px;letter-spacing:-.02em}
 .t2 .f{font-size:150px;letter-spacing:-.02em;margin-top:8px}
 .burst{position:absolute;left:0;top:352px;width:500px;height:360px;z-index:2}
 .burst img{position:absolute}
 .back{left:0;top:652px;width:500px;height:60px;z-index:1}
 .front{left:0;top:694px;width:500px;height:150px;z-index:3}
-.bagt{position:absolute;left:0;top:718px;width:500px;text-align:center;font-family:Jost;font-weight:500;color:#2a0a04;z-index:4;font-feature-settings:normal}
+.bagt{position:absolute;left:0;top:718px;width:500px;text-align:center;font-family:"Jost";font-weight:500;color:#2a0a04;z-index:4;font-feature-settings:normal}
 .bagt p{font-size:20px;line-height:1.3;letter-spacing:.16em}.bagt .hb2{font-size:45px;line-height:1.25;letter-spacing:.14em;padding-left:.14em}
-.iri{position:absolute;right:14px;top:640px;width:92px;height:92px;border-radius:50%;z-index:7;background:#b80000;border:3px solid #f3dc85;color:#fff;font-family:"Noto Serif JP",serif;font-weight:700;font-size:21px;line-height:1.1;text-align:center;padding-top:10px}
+.iri{position:absolute;right:14px;top:640px;width:92px;height:92px;border-radius:50%;z-index:7;background:#b80000;border:3px solid #f3dc85;color:#fff;font-family:"Noto Sans JP","Hiragino Sans",sans-serif;font-weight:700;font-size:21px;line-height:1.1;text-align:center;padding-top:10px}
 .iri .n{font-size:42px;line-height:.95}
 .t2 .f{font-size:144px;padding-right:14px}
 .iri{top:702px;right:8px}
@@ -164,3 +164,34 @@ body{background:#fff}
 /* 青海波（tools/wave.py で作成） */
 .wave{height:50px;background:url(images/wave.svg) 0 0/50px 50px repeat-x}
 .price{bottom:50px}#締め .price{bottom:50px}
+
+/* 12/29 フォント：見出し＝Zen Kaku Gothic New／本文・商品名＝Noto Sans JP／英数字＝Jost */
+.ttl b,h2,.catch,.lim,.sum,.t2 b,.top,.iri,.hd h3,.fl h4,.day h4,.grid8 b,.pr .now .yen,.pr .old,.shop{font-weight:900}
+.n,.no,.pr .off em{font-weight:700}
+.t2 .w{font-size:76px;letter-spacing:-.03em}.t2 .f{font-size:152px;letter-spacing:-.03em;margin-top:4px}
+.bagt{font-weight:600;top:727px}
+h2,.catch,.hd .q,.grid8 b,.fl span{font-family:"Jost","Noto Sans JP","Hiragino Sans",sans-serif}
+.hd .q{font-size:19px}
+.tx,.fl p,td,.lead{letter-spacing:-.01em}
+.fl p{letter-spacing:-.025em}
+td{letter-spacing:-.035em}
+.t2 .f{padding-right:26px}
+.x{font-family:"Noto Sans JP",sans-serif;font-style:normal;font-weight:900;margin:0 1px}
+
+/* 12/29 明るめ＋FVの構成変更（放射＋日の丸＋波） */
+:root{--red:#d3141a;--be:#ffedca;--be2:#fff4e0;--cream:#fce3b6}
+.page{background:#e02a1e}
+#FV{height:984px;background:repeating-conic-gradient(from -5deg at 50% 236px,#ea3a2b 0 10deg,#e02a1e 0 20deg)}
+.sun{position:absolute;left:45px;top:30px;width:410px;height:410px;border-radius:50%;background:var(--be)}
+.top{top:72px;color:var(--red);font-size:25px}.top .n{font-size:27px}
+.t2{top:116px;color:var(--red)}
+.t2 .w{font-size:66px}.t2 .f{font-size:142px;margin-top:6px;padding-right:6px}
+.burst{top:372px;height:380px}
+.nami{position:absolute;left:0;bottom:182px;z-index:3}
+#FV .price{bottom:0;border-top:0}
+.iri{top:226px;right:8px;width:94px;height:94px;background:#d9ab22;border-color:#fff1c4;color:#fff}
+h2,.catch,.lim,.sum,.t2 b,.top,.iri,.day h4{font-family:"Jost","Zen Kaku Gothic New","Hiragino Sans",sans-serif;font-weight:900}
+h2 .n,.sum .n,.top .n,.iri .n{font-weight:700}
+.hd h3,.fl h4,.grid8 b{font-weight:700}
+.t2{left:0;right:0}.t2 .w{font-size:62px}
+td{letter-spacing:0}
