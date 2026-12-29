@@ -126,3 +126,38 @@ h2{font-size:37px;letter-spacing:.05em}
 .shop{font-weight:700}
 .n,.no,.pr .off em{font-weight:600}
 #商品仕様 h2{font-size:32px}
+
+/* 12/29 福袋感アップ：和柄市松＋紙袋から飛び出す商品。白い面は使わずベージュ／赤に */
+:root{--be:#fbe8c9;--be2:#fdf1dd;--cream:#f8dfb8}
+body{background:#fff}
+.red{background:conic-gradient(#cb1719 25%,#b81009 0 50%,#cb1719 0 75%,#b81009 0) 0 0/83.334px 83.334px;color:#fff}
+.price{background:var(--be)}
+.card,.grid8 div,.day div{background:var(--be2)}
+.grid8 .ph{background:none}
+.full,.tri img{mix-blend-mode:multiply}
+#商品仕様{background:var(--be)}
+.motif{opacity:.3}
+.fl li,th,td,tr:last-child>*{border-color:#dcbf8d}
+
+/* FV：支給の参考（市松・花びら・金の箱から飛び出す商品） */
+#FV{height:1072px}
+.kumo{position:absolute;width:190px;height:107px;background:#d6b44c;-webkit-mask:url(images/cloud.png) 0 0/100% 100%;mask:url(images/cloud.png) 0 0/100% 100%}
+.top{position:absolute;top:32px;left:0;width:100%;text-align:center;font-family:"Noto Serif JP",serif;font-weight:700;font-size:27px;line-height:1.3;letter-spacing:.16em;z-index:3}
+.top .n{font-size:29px;letter-spacing:.1em;margin-left:14px}
+.t2{position:absolute;top:80px;left:0;width:100%;text-align:center;color:#fff;z-index:3}
+.t2 b{display:block;font-family:"Noto Serif JP","Hiragino Mincho ProN",serif;font-weight:700;line-height:1;white-space:nowrap}
+.t2 .w{font-size:78px;letter-spacing:-.02em}
+.t2 .f{font-size:150px;letter-spacing:-.02em;margin-top:8px}
+.burst{position:absolute;left:0;top:352px;width:500px;height:360px;z-index:2}
+.burst img{position:absolute;filter:drop-shadow(0 3px 4px rgba(60,0,0,.42))}
+.back{left:0;top:652px;width:500px;height:60px;z-index:1}
+.front{left:0;top:694px;width:500px;height:150px;z-index:3}
+.bagt{position:absolute;left:0;top:718px;width:500px;text-align:center;font-family:Jost;font-weight:500;color:#2a0a04;z-index:4;font-feature-settings:normal}
+.bagt p{font-size:20px;line-height:1.3;letter-spacing:.16em}.bagt .hb2{font-size:45px;line-height:1.25;letter-spacing:.14em;padding-left:.14em}
+.iri{position:absolute;right:14px;top:640px;width:92px;height:92px;border-radius:50%;z-index:7;background:#b80000;border:3px solid #f3dc85;color:#fff;font-family:"Noto Serif JP",serif;font-weight:700;font-size:21px;line-height:1.1;text-align:center;padding-top:10px}
+.iri .n{font-size:42px;line-height:.95}
+.t2 .f{font-size:144px;padding-right:14px}
+.iri{top:702px;right:8px}
+#FV{height:1056px}
+.bagt{width:440px;top:720px}.bagt p{font-size:18px;letter-spacing:.13em}.bagt .hb2{font-size:43px;letter-spacing:.11em;padding-left:.11em}
+.iri{top:706px;right:4px}
