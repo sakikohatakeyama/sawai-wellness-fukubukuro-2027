@@ -277,3 +277,4 @@ section[id^="商品紹介"] h2{color:#a50c12}
 #商品紹介5.red{background-position:0 -47px!important}
 #商品紹介6.red{background-position:0 -55px!important}
 #商品紹介7.red{background-position:0 -56px!important}
+.hd h3 .qi{font-family:"Jost","Noto Sans JP","Hiragino Sans",sans-serif;font-weight:700;font-size:25px;letter-spacing:.05em;color:var(--red);margin-left:14px}
