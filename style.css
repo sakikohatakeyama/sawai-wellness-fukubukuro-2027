@@ -245,3 +245,11 @@ section[id^="商品紹介"] h2{color:#a50c12}
 #商品紹介2.red{background-position:0 -60px!important}
 #商品紹介3.red{background-position:0 -82px!important}
 #商品紹介4.red{background-position:0 -27px!important}
+/* 商品紹介のタイトルは左ぞろえ（番号の位置を01〜08で統一） */
+.card .hd{justify-content:flex-start!important;width:auto!important;margin-left:0!important;margin-right:0!important;padding-left:20px!important;padding-right:0!important}
+/* 商品紹介の背景は金→赤→金→赤。市松の目は4ブロック通し */
+#商品紹介2.red,#商品紹介4.red{background-image:repeating-conic-gradient(#e02a1e 0 25%,#ea3a2b 0 50%)}
+#商品紹介2.red,#商品紹介3.red,#商品紹介4.red{padding-top:28px}
+#商品紹介2.red{background-position:0 -60px!important}
+#商品紹介3.red{background-position:0 -26px!important}
+#商品紹介4.red{background-position:0 -83px!important}
